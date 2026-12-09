@@ -1,9 +1,9 @@
 [package]
-name = "Crown Launcher"
+name = "Crown-Launcher"
 version = "0.2.0"
 edition = "2021"
 license = "MIT"
-description = "Downloads, prepares and starts Crown builds"
+description = "Crown Launcher Best Minecraft Java And Rust Launcher"
 
 [workspace]
 
